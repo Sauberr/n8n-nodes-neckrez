@@ -1,0 +1,56 @@
+{
+    "name": "n8n-nodes-neckrez",
+    "version": "0.1.0",
+    "description": "n8n node for Neckrez: create, list, reboot and delete cloud servers and backups, check the balance. Servers are paid for in crypto.",
+    "license": "MIT",
+    "homepage": "https://neckrez.tech/docs/sdk",
+    "keywords": [
+        "n8n-community-node-package",
+        "n8n",
+        "neckrez",
+        "vps",
+        "cloud",
+        "server",
+        "crypto"
+    ],
+    "author": {
+        "name": "sauberr",
+        "email": "sauberr10@gmail.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Sauberr/n8n-nodes-neckrez.git"
+    },
+    "scripts": {
+        "build": "n8n-node build",
+        "build:watch": "tsc --watch",
+        "dev": "n8n-node dev",
+        "lint": "n8n-node lint",
+        "lint:fix": "n8n-node lint --fix",
+        "release": "n8n-node release",
+        "prepublishOnly": "n8n-node prerelease"
+    },
+    "files": [
+        "dist"
+    ],
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "strict": true,
+        "credentials": [
+            "dist/credentials/NeckrezApi.credentials.js"
+        ],
+        "nodes": [
+            "dist/nodes/Neckrez/Neckrez.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@n8n/node-cli": "^1.5.4",
+        "eslint": "9.32.0",
+        "prettier": "3.6.2",
+        "release-it": "^21.1.0",
+        "typescript": "5.9.2"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    }
+}
